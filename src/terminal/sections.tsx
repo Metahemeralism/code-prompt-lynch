@@ -4,6 +4,7 @@ import githubLogo from '../assets/brands/github.svg';
 import gmailLogo from '../assets/brands/gmail.svg';
 import wandererArt from '../assets/wanderer.png';
 import avatarArt from '../assets/avatar.jpg';
+import cvAsset from '../assets/evan-lynch-cv.pdf.asset.json';
 
 // ~120KB of country geometry — only fetched when the map is opened.
 const TravelMap = lazy(() => import('./TravelMap'));
@@ -53,6 +54,19 @@ const LinkRow = ({
   </div>
 );
 
+const CvDownloadLink = () => (
+  <div className="flex gap-2 text-sm">
+    <span className="text-gray-600 shrink-0">→</span>
+    <a
+      href={cvAsset.url}
+      download="Evan-Lynch-CV.pdf"
+      className="text-blue-400 hover:text-blue-300 underline underline-offset-2"
+    >
+      Download my CV (PDF)
+    </a>
+  </div>
+);
+
 const LiveDot = () => (
   <span className="ml-2 text-green-400 text-sm">
     <span className="inline-block h-1.5 w-1.5 rounded-full bg-green-400 mr-1 align-middle animate-pulse" />
@@ -66,19 +80,14 @@ const LiveDot = () => (
 
 const aboutParagraphs = [
   "I'm a Renewable Fuels Researcher at BloombergNEF in London, covering biofuels — regional biofuel-credit supply and demand, pricing modelling, and policy research.",
-  'I graduated from UCL in September 2026 with an MSc in Engineering with Finance (Distinction, Dean’s List, top 5% of the faculty), having previously graduated with a BEng in Chemical Engineering from Bath. My thesis, published on SSRN, built a physics-enforced network for recovering latent convenience yield from commodity futures and won the UCL Mechanical Engineering Prize for Best Individual Project 2026.',
-  'I co-founded Encode London — the UK chapter of a global AI safety organisation — and spent summer 2026 at MSCI as a Summer Analyst on the Institutional Client Strategy & Execution team.',
+  'I graduated from UCL with an MSc in Engineering with Finance, having previously graduated with a BEng in Chemical Engineering from Bath.',
 ];
 
 const aboutFacts: { label: string; value: string }[] = [
   { label: 'Focus', value: 'Energy · AI Safety' },
   {
     label: 'Education',
-    value: 'MSc Engineering with Finance, UCL (Distinction, Dean’s List, Sep 2026) · BEng Chemical Engineering, Bath',
-  },
-  {
-    label: 'Award',
-    value: 'UCL Mechanical Engineering Prize — Best Individual Project 2026',
+    value: 'MSc Engineering with Finance, UCL · BEng Chemical Engineering, Bath',
   },
   {
     label: 'Technical',
@@ -127,6 +136,10 @@ export const AboutSection = () => (
       ))}
     </dl>
 
+    <div className="mt-5">
+      <CvDownloadLink />
+    </div>
+
     <p className="text-gray-500 text-sm mt-5">
       Type <span className="text-green-400">experience</span> for the full history, or{' '}
       <span className="text-green-400">projects</span> for what I've built.
@@ -171,6 +184,7 @@ interface ExperienceEntry {
   current: boolean;
   accent: 'amber' | 'cyan' | 'violet' | 'blue' | 'emerald' | 'orange';
   quote?: string;
+  details?: string[];
 }
 
 // Chronological, oldest first — the timeline reads top (start) to bottom (now).
@@ -212,6 +226,10 @@ export const experienceEntries: ExperienceEntry[] = [
     accent: 'blue',
     quote:
       'Built AP-PEN, a hard-constrained physics-enforced network recovering the latent convenience yield from commodity futures term structures — my MSc thesis, graded 86%.',
+    details: [
+      'Dean’s List — top 5% of the faculty.',
+      'Highest-scoring thesis in my programme — UCL Mechanical Engineering Prize, Best Individual Project 2026.',
+    ],
   },
   {
     company: 'MSCI',
@@ -253,6 +271,10 @@ export const ExperienceTimeline = () => (
   <div className="my-1 max-w-2xl">
     <SectionHeading title="Professional Experience" subtitle="Start to now." />
 
+    <div className="mb-5">
+      <CvDownloadLink />
+    </div>
+
     <div className="relative">
       <div
         className="absolute left-5 top-2 bottom-2 border-l-2 border-dashed border-gray-700"
@@ -287,6 +309,16 @@ export const ExperienceTimeline = () => (
               {entry.quote && (
                 <div className="mt-2 text-gray-400 text-sm italic border-l-2 border-gray-700 pl-3">
                   “{entry.quote}”
+                </div>
+              )}
+              {entry.details && (
+                <div className="mt-2 flex flex-col gap-1">
+                  {entry.details.map((detail) => (
+                    <p key={detail} className="text-gray-400 text-sm">
+                      <span className="text-gray-600 mr-2">→</span>
+                      {detail}
+                    </p>
+                  ))}
                 </div>
               )}
             </div>
