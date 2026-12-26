@@ -66,15 +66,19 @@ const LiveDot = () => (
 
 const aboutParagraphs = [
   "I'm a Renewable Fuels Analyst at BloombergNEF in London, covering biofuels — regional biofuel-credit supply and demand, pricing modelling, and policy research.",
-  'I recently finished an MSc in Engineering with Finance at UCL (Distinction, Dean’s List), having graduated with a BEng in Chemical Engineering from Bath. My thesis built a physics-enforced network for recovering latent convenience yield from commodity futures.',
+  'I graduated from UCL in September 2026 with an MSc in Engineering with Finance (Distinction, Dean’s List, top 5% of the faculty), having previously graduated with a BEng in Chemical Engineering from Bath. My thesis, published on SSRN, built a physics-enforced network for recovering latent convenience yield from commodity futures and won the UCL Mechanical Engineering Prize for Best Individual Project 2026.',
   'I co-founded Encode London — the UK chapter of a global AI safety organisation — and spent summer 2026 at MSCI as a Summer Analyst on the Institutional Client Strategy & Execution team.',
 ];
 
 const aboutFacts: { label: string; value: string }[] = [
-  { label: 'Focus', value: 'AI Safety · Quantitative Trading · Data Science' },
+  { label: 'Focus', value: 'Energy · AI Safety' },
   {
     label: 'Education',
-    value: 'MSc Engineering with Finance, UCL (Distinction, Dean’s List) · BEng Chemical Engineering, Bath',
+    value: 'MSc Engineering with Finance, UCL (Distinction, Dean’s List, Sep 2026) · BEng Chemical Engineering, Bath',
+  },
+  {
+    label: 'Award',
+    value: 'UCL Mechanical Engineering Prize — Best Individual Project 2026',
   },
   {
     label: 'Technical',
@@ -138,16 +142,17 @@ export const TldrSection = () => (
   <div className="my-1 max-w-2xl">
     <div className="border-l-2 border-green-500/40 pl-4 flex flex-col gap-2">
       <p className="text-gray-200 text-sm leading-relaxed">
-        Renewable Fuels Analyst at BloombergNEF, covering biofuels. MSc Engineering with
-        Finance from UCL (Distinction, Dean&rsquo;s List). Co-founded Encode London (AI
-        safety). Previously MSCI, Datactics and Shell.
+        Renewable Fuels Analyst at BloombergNEF, covering biofuels. UCL MSc Engineering
+        with Finance (Distinction, Dean&rsquo;s List, Sep 2026). Co-founded Encode London
+        (AI safety). Previously MSCI, Datactics and Shell.
       </p>
       <p className="text-gray-400 text-sm leading-relaxed">
         Thesis: AP-PEN, a physics-enforced network for inverting the latent convenience
-        yield of commodity futures.
+        yield of commodity futures — published on SSRN and awarded the UCL Mechanical
+        Engineering Prize for Best Individual Project 2026.
       </p>
       <p className="text-gray-500 text-sm">
-        Interested in AI safety, quantitative trading and data science.
+        Interested in energy and AI safety.
       </p>
     </div>
   </div>
@@ -225,6 +230,7 @@ export const experienceEntries: ExperienceEntry[] = [
     dateRange: 'Sep 2026 – Present',
     current: true,
     accent: 'orange',
+    quote: 'North American and European biofuels researcher.',
   },
 ];
 
@@ -402,6 +408,7 @@ export const projects: Project[] = [
     tech: ['Python', 'JAX', 'Flax', 'Kalman Filter'],
     description:
       'MSc thesis (86%): a hard-constrained, physics-enforced network that recovers the latent convenience yield from Gibson–Schwartz commodity futures curves, benchmarked against a Kalman filter.',
+    note: 'Published on SSRN · UCL Mechanical Engineering Prize, Best Individual Project 2026.',
     links: [
       {
         label: 'Read the pre-print (SSRN)',
@@ -648,9 +655,9 @@ export const socials: Social[] = [
     icon: gmailLogo,
   },
   {
-    label: 'Email (UCL)',
-    value: 'evan.lynch.25@ucl.ac.uk',
-    href: 'mailto:evan.lynch.25@ucl.ac.uk',
+    label: 'Email (UCL Alumni)',
+    value: 'evan.lynch.25@alumni.ucl.ac.uk',
+    href: 'mailto:evan.lynch.25@alumni.ucl.ac.uk',
     icon: gmailLogo,
   },
 ];
