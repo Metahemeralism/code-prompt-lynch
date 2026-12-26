@@ -65,7 +65,7 @@ const LiveDot = () => (
  * ------------------------------------------------------------------ */
 
 const aboutParagraphs = [
-  "I'm a Renewable Fuels Analyst at BloombergNEF in London, covering biofuels — regional biofuel-credit supply and demand, pricing modelling, and policy research.",
+  "I'm a Renewable Fuels Researcher at BloombergNEF in London, covering biofuels — regional biofuel-credit supply and demand, pricing modelling, and policy research.",
   'I graduated from UCL in September 2026 with an MSc in Engineering with Finance (Distinction, Dean’s List, top 5% of the faculty), having previously graduated with a BEng in Chemical Engineering from Bath. My thesis, published on SSRN, built a physics-enforced network for recovering latent convenience yield from commodity futures and won the UCL Mechanical Engineering Prize for Best Individual Project 2026.',
   'I co-founded Encode London — the UK chapter of a global AI safety organisation — and spent summer 2026 at MSCI as a Summer Analyst on the Institutional Client Strategy & Execution team.',
 ];
@@ -142,7 +142,7 @@ export const TldrSection = () => (
   <div className="my-1 max-w-2xl">
     <div className="border-l-2 border-green-500/40 pl-4 flex flex-col gap-2">
       <p className="text-gray-200 text-sm leading-relaxed">
-        Renewable Fuels Analyst at BloombergNEF, covering biofuels. UCL MSc Engineering
+        Renewable Fuels Researcher at BloombergNEF, covering biofuels. UCL MSc Engineering
         with Finance (Distinction, Dean&rsquo;s List, Sep 2026). Co-founded Encode London
         (AI safety). Previously MSCI, Datactics and Shell.
       </p>
@@ -225,7 +225,7 @@ export const experienceEntries: ExperienceEntry[] = [
   {
     company: 'BloombergNEF',
     abbr: 'BNEF',
-    role: 'Renewable Fuels Analyst',
+    role: 'Renewable Fuels Researcher',
     location: 'London',
     dateRange: 'Sep 2026 – Present',
     current: true,
@@ -664,7 +664,7 @@ export const socials: Social[] = [
 
 export const SocialsSection = () => (
   <div className="my-1 max-w-2xl">
-    <SectionHeading title="Elsewhere" subtitle="Reach out for collaborations, or just to chat." />
+    <SectionHeading title="Elsewhere" subtitle="Working on, or thinking about, how to tackle the greatest challenges? I'd be very keen to chat — get in touch." />
     <div className="flex flex-col gap-2.5">
       {socials.map((social) => (
         <a
@@ -943,7 +943,7 @@ export const WhoAmI = () => (
     <div>
       <div className="text-white">evan</div>
       <div className="text-gray-500 text-sm">
-        Renewable Fuels Analyst at BloombergNEF. Type{' '}
+        Renewable Fuels Researcher at BloombergNEF. Type{' '}
         <span className="text-green-400">about</span> for more.
       </div>
     </div>
